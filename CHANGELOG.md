@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.21](https://github.com/vst/hostpatrol/compare/v0.0.20...v0.0.21) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** upgrade nixpkgs to v26.11 ([1c452f8](https://github.com/vst/hostpatrol/commit/1c452f80fbb7787d9f0b15a7832ae82ded582201))
+
 ## [0.0.20](https://github.com/vst/hostpatrol/compare/v0.0.19...v0.0.20) (2026-07-24)
 
 
